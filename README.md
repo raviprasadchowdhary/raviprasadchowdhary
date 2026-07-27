@@ -66,11 +66,11 @@
 ### 🤖 AI & Copilot Tools
 <div>
 
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat-square&logo=github&logoColor=white)
+![MS Copilot](https://img.shields.io/badge/MS%20Copilot-00A4EF?style=flat-square&logo=microsoft&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=flat-square&logo=openai&logoColor=white)
-![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat-square&logo=github&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B6?style=flat-square&logo=google&logoColor=white)
-![MS Copilot](https://img.shields.io/badge/MS%20Copilot-00A4EF?style=flat-square&logo=microsoft&logoColor=white)
 
 </div>
 
