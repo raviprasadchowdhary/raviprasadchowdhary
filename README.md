@@ -39,8 +39,8 @@
 ### 🔌 API Testing
 <div>
 
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![Insomnia](https://img.shields.io/badge/Insomnia-4000BF?style=flat-square&logo=insomnia&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![REST Assured](https://img.shields.io/badge/REST%20Assured-43B02A?style=flat-square&logo=java&logoColor=white)
 
 </div>
