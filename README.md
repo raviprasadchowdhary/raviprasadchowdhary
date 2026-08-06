@@ -123,14 +123,13 @@
 
 <div>
 
-![Azure Fundamentals](https://img.shields.io/badge/AZ--900-Azure%20Fundamentals-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
+[![Azure Fundamentals](https://img.shields.io/badge/AZ--900-Azure%20Fundamentals-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)](https://learn.microsoft.com/en-in/users/raviprasadchowdhary/credentials/b4a2e6363344b6c1)
 ![GitHub Fundamentals](https://img.shields.io/badge/GH--900-GitHub%20Fundamentals-181717?style=flat-square&logo=github&logoColor=white)
-![CCA--F](https://img.shields.io/badge/CCA--F-Claude%20Certified%20Architect%20--%20Foundations-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![Scrum Fundamentals](https://img.shields.io/badge/Scrum%20Fundamentals%20Certified-009FDA?style=flat-square&logo=scrumalliance&logoColor=white)
-![HackerRank SQL](https://img.shields.io/badge/SQL%20Basic-HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white)
-![JavaScript Basic](https://img.shields.io/badge/JavaScript%20Basic-HackerRank-F7DF1E?style=flat-square&logo=hackerrank&logoColor=black)
-![Google Generative AI](https://img.shields.io/badge/Generative%20AI-Google%20Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
-![Atlassian Jira](https://img.shields.io/badge/Jira%20Fundamentals-Atlassian-0052CC?style=flat-square&logo=atlassian&logoColor=white)
+[![CCA--F](https://img.shields.io/badge/CCA--F-Claude%20Certified%20Architect%20--%20Foundations-D97757?style=flat-square&logo=anthropic&logoColor=white)](https://verify.skilljar.com/c/y3p2j5j9va38)
+[![Microsoft Credential](https://img.shields.io/badge/Microsoft%20Credential-Learn%20Profile-0078D4?style=flat-square&logo=microsoft&logoColor=white)](https://learn.microsoft.com/en-us/users/raviprasadchowdhary/credentials/b78a7b064301b75e)
+[![Scrum Fundamentals](https://img.shields.io/badge/Scrum%20Fundamentals%20Certified-009FDA?style=flat-square&logo=scrumalliance&logoColor=white)](https://www.scrumstudy.com/certification/verify?type=SFC&number=1003673)
+[![HackerRank SQL](https://img.shields.io/badge/SQL%20Basic-HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/certificates/145cd82bc49b)
+[![JavaScript Basic](https://img.shields.io/badge/JavaScript%20Basic-HackerRank-F7DF1E?style=flat-square&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/certificates/e1fa73daed56)
 
 </div>
 
