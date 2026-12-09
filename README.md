@@ -15,10 +15,12 @@
 
 <table>
   <tr>
-    <td align="center" width="25%"><sub>EXPERIENCE</sub><br><strong>5+ YEARS</strong></td>
-    <td align="center" width="25%"><sub>DEFECTS RESOLVED</sub><br><strong>200+</strong></td>
-    <td align="center" width="25%"><sub>AUTOMATED TESTS</sub><br><strong>1,370+</strong></td>
-    <td align="center" width="25%"><sub>EXECUTION GAIN</sub><br><strong>25%</strong></td>
+    <td align="center" width="50%"><sub>QUALITY ENGINEERING EXPERIENCE</sub><br><strong>5+ YEARS</strong></td>
+    <td align="center" width="50%"><sub>DEFECTS RESOLVED</sub><br><strong>200+</strong></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><sub>PLAYWRIGHT E2E TESTS</sub><br><strong>1,370+</strong></td>
+    <td align="center" width="50%"><sub>FASTER TEST EXECUTION</sub><br><strong>25%</strong></td>
   </tr>
 </table>
 
