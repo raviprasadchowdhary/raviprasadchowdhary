@@ -24,11 +24,11 @@
 
 <div align="center">
 
-### CONTRIBUTION SNAKE
+### LIVE QUALITY SIGNAL
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/contribution-snake-dark.svg">
-  <img alt="Animated snake traversing Raviprasad's GitHub contribution graph" src="./assets/contribution-snake-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-signal-dark.svg">
+  <img alt="Animated quality signal sweeping across Raviprasad's GitHub contribution activity" src="./assets/activity-signal-light.svg" width="100%">
 </picture>
 
 </div>
