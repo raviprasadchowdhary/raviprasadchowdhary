@@ -1,151 +1,136 @@
 <div align="center">
 
-<!-- Animated Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6366F1&height=200&section=header&text=Raviprasad&fontSize=50&fontColor=ffffff&fontAlignY=55&desc=QA%20Engineer%20%7C%20Automation%20Engineer%20%7C%20SDET&descAlign=50&descAlignY=70" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&section=header&color=0:111827,50:1D4ED8,100:84CC16&text=RAVIPRASAD%20CHOWDHARY&fontSize=42&fontColor=FFFFFF&fontAlignY=42&desc=QUALITY%20ENGINEER%20%7C%20SDET%20%7C%20AUTOMATION&descSize=17&descAlignY=63&animation=twinkling" alt="Animated RAVIPRASAD CHOWDHARY header" width="100%">
 
-<!-- Social Links -->
-<div style="margin: 20px 0;">
+<a href="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=1700&pause=700&color=84CC16&center=true&vCenter=true&width=740&height=55&lines=PLAN%20%E2%86%92%20TEST%20%E2%86%92%20LEARN%20%E2%86%92%20IMPROVE;QUALITY%20BUILT%20IN%20AT%20EVERY%20STEP;AUTOMATE%20WITH%20PURPOSE.%20SHIP%20WITH%20CONFIDENCE.">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=1700&pause=700&color=84CC16&center=true&vCenter=true&width=740&height=55&lines=PLAN%20%E2%86%92%20TEST%20%E2%86%92%20LEARN%20%E2%86%92%20IMPROVE;QUALITY%20BUILT%20IN%20AT%20EVERY%20STEP;AUTOMATE%20WITH%20PURPOSE.%20SHIP%20WITH%20CONFIDENCE." alt="Animated quality engineering workflow">
+</a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-raviprasad07-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raviprasad07)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Ravionus.com-6366F1?style=for-the-badge&logo=google-chrome&logoColor=white)](https://ravionus.com)
-[![GitHub](https://img.shields.io/badge/GitHub-raviprasadchowdhary-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raviprasadchowdhary)
-[![Email](https://img.shields.io/badge/Email-Raviprasad.QE%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Raviprasad.QE@gmail.com)
-
-</div>
-
----
+[<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="" height="20"> <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=flat-square" alt="LinkedIn: Connect">](https://www.linkedin.com/in/raviprasad07)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-RAVIONUS-84CC16?style=flat-square&logo=googlechrome&logoColor=111827)](https://ravionus.com)
+[![GitHub](https://img.shields.io/badge/GITHUB-PROFILE-111827?style=flat-square&logo=github&logoColor=white)](https://github.com/raviprasadchowdhary)
+[![Email](https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:Raviprasad.QE@gmail.com)
 
 </div>
 
-## 👋 About Me
+<table>
+  <tr>
+    <td align="center" width="25%"><sub>EXPERIENCE</sub><br><strong>5+ YEARS</strong></td>
+    <td align="center" width="25%"><sub>DEFECTS RESOLVED</sub><br><strong>200+</strong></td>
+    <td align="center" width="25%"><sub>AUTOMATED TESTS</sub><br><strong>1,370+</strong></td>
+    <td align="center" width="25%"><sub>EXECUTION GAIN</sub><br><strong>25%</strong></td>
+  </tr>
+</table>
 
-> QA Engineer with **5+ years** of hands-on experience building robust test frameworks, catching bugs before users do, and optimizing CI. I specialize in **end-to-end testing**, **test automation**, and **API testing** across US healthcare, enterprise SaaS, and product engineering domains.
+<div align="center">
 
-<!--**Currently open to:** QA Engineer / SDET / Automation Engineer roles in **Bangalore, Hyderabad, Pune, or Remote** -->
+### CONTRIBUTION SNAKE
 
----
-
-## 🛠️ Tech Stack
-
-### 🎭 Automation & Frameworks
-<div>
-
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-</div>
-
-### 🔌 API Testing
-<div>
-
-![Insomnia](https://img.shields.io/badge/Insomnia-4000BF?style=flat-square&logo=insomnia&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![REST Assured](https://img.shields.io/badge/REST%20Assured-43B02A?style=flat-square&logo=java&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contribution-snake-dark.svg">
+  <img alt="Animated snake traversing Raviprasad's GitHub contribution graph" src="./assets/contribution-snake-light.svg" width="100%">
+</picture>
 
 </div>
 
-### ⚙️ CI/CD & DevOps
-<div>
+## `01` &nbsp; OPERATOR PROFILE
 
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+> I build quality into the delivery process: reliable automation, practical test strategy, and fast feedback before issues reach production.
+
+QA Engineer with **5+ years of experience** across **US healthcare, enterprise SaaS, and learning platforms**. Focused on end-to-end testing, API quality, CI/CD, and scalable test frameworks.
+
+## `02` &nbsp; CAPABILITY MATRIX
+
+### 01 / UI AUTOMATION
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" alt="" height="20"> <img src="https://img.shields.io/badge/PLAYWRIGHT-2EAD33?style=flat-square" alt="Playwright">
+![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-282828?style=flat-square&logo=javascript&logoColor=F7DF1E)
+
+### 02 / API VALIDATION
+
+![Postman](https://img.shields.io/badge/POSTMAN-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Insomnia](https://img.shields.io/badge/INSOMNIA-4000BF?style=flat-square&logo=insomnia&logoColor=white)
+<img src="https://rest-assured.io/favicon.ico" alt="" height="20"> <img src="https://img.shields.io/badge/REST_ASSURED-43B02A?style=flat-square" alt="REST Assured">
+
+### 03 / DELIVERY & DATA
+
+![GitHub Actions](https://img.shields.io/badge/GITHUB_ACTIONS-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![JIRA](https://img.shields.io/badge/JIRA-0052CC?style=flat-square&logo=jira&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-475569?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MONGODB-16A34A?style=flat-square&logo=mongodb&logoColor=white)
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" alt="" height="20"> <img src="https://img.shields.io/badge/ORACLE-F80000?style=flat-square" alt="Oracle">
 
-</div>
+### 04 / AI-ASSISTED ENGINEERING
 
-### 💾 Data & Backend
-<div>
+![GitHub Copilot](https://img.shields.io/badge/COPILOT-000000?style=flat-square&logo=githubcopilot&logoColor=white)
+<img src="https://copilot.microsoft.com/favicon.ico" alt="" height="20"> <img src="https://img.shields.io/badge/MS_COPILOT-0078D4?style=flat-square" alt="Microsoft Copilot">
+![Claude](https://img.shields.io/badge/CLAUDE-D97757?style=flat-square&logo=anthropic&logoColor=white)
+<img src="https://openai.com/favicon.svg" alt="" height="20"> <img src="https://img.shields.io/badge/CHATGPT-10A37F?style=flat-square" alt="ChatGPT">
+![Gemini](https://img.shields.io/badge/GEMINI-8E75B6?style=flat-square&logo=googlegemini&logoColor=white)
 
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
+## `03` &nbsp; PROJECT DEPLOYMENT
 
-</div>
+<table>
+  <tr>
+    <td width="62%" valign="top">
+      <h3>RAVIONUS <sub>/ DEVELOPER TOOLS + LEARNING</sub></h3>
+      <p>Independent project: a static platform for practical utilities and interactive learning.</p>
+      <p><a href="https://ravionus.com"><img src="https://img.shields.io/badge/OPEN_LIVE_SITE-84CC16?style=for-the-badge&logo=googlechrome&logoColor=111827" alt="Open the live Ravionus site"></a>
+      <a href="https://github.com/Ravionus/ravionus.com"><img src="https://img.shields.io/badge/INSPECT_SOURCE-111827?style=for-the-badge&logo=github&logoColor=white" alt="Inspect Ravionus source"></a></p>
+      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Python</code> <code>Playwright</code> <code>Firebase</code></p>
+    </td>
+    <td width="38%" valign="top">
+      <strong>22</strong> utilities: Base64, JSON, JWT, QR, Regex<br><br>
+      <strong>11</strong> interactive code playgrounds<br><br>
+      <strong>1,370+</strong> Playwright E2E tests<br><br>
+      <strong>Firebase</strong> auth + optional cloud sync<br><br>
+      <strong>GitHub Actions</strong> regression and smoke runs
+    </td>
+  </tr>
+</table>
 
-### 🤖 AI & Copilot Tools
-<div>
+Quizzes, progress tracking, and Canvas-based certificates are included. Core features are usable without an account.
 
-![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat-square&logo=github&logoColor=white)
-![MS Copilot](https://img.shields.io/badge/MS%20Copilot-00A4EF?style=flat-square&logo=microsoft&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=flat-square&logo=openai&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B6?style=flat-square&logo=google&logoColor=white)
+## `04` &nbsp; DELIVERY RECORD
 
-</div>
+| Organization | Timeline | Domain |
+|:---|:---|:---|
+| **Talentica Software** | Jun 2026 — Present | Product engineering / SaaS |
+| **Cognizant** | Aug 2021 — Jun 2026 | US healthcare / Enterprise SaaS / LMS |
 
----
+| Outcome | Result |
+|:---|:---|
+| Critical post-production defects | **Zero** across 4 major projects |
+| Test execution efficiency | **25%** improvement |
+| Defect discovery and resolution | **200+**, including **15+ critical** |
+| Team development | Mentored **5+ junior testers** |
+| Recognition | **Coral Award**, Apr 2025 and Jul 2023 |
 
-## 🚀 Ravionus - Personal Project
+## `05` &nbsp; CREDENTIALS
 
-<div align="center">
+[<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" alt="" height="20"> <img src="https://img.shields.io/badge/AZ--900-AZURE_FUNDAMENTALS-0078D4?style=flat-square" alt="Azure Fundamentals">](https://learn.microsoft.com/en-us/users/raviprasadchowdhary/credentials/b78a7b064301b75e)
+[![GitHub Fundamentals](https://img.shields.io/badge/GH--900-GITHUB_FUNDAMENTALS-111827?style=flat-square&logo=github&logoColor=white)](https://learn.microsoft.com/en-in/users/raviprasadchowdhary/credentials/b4a2e6363344b6c1)
+[![Claude Certified Architect](https://img.shields.io/badge/CCA--F-CLAUDE_ARCHITECT-D97757?style=flat-square&logo=anthropic&logoColor=white)](https://verify.skilljar.com/c/y3p2j5j9va38)
+[<img src="https://www.scrumstudy.com/favicon.ico" alt="" height="20"> <img src="https://img.shields.io/badge/SCRUM-FUNDAMENTALS-009FDA?style=flat-square" alt="Scrum Fundamentals">](https://www.scrumstudy.com/certification/verify?type=SFC&number=1003673)
+[![SQL Basic](https://img.shields.io/badge/SQL-BASIC-475569?style=flat-square&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/certificates/145cd82bc49b)
+[![JavaScript Basic](https://img.shields.io/badge/JAVASCRIPT-BASIC-282828?style=flat-square&logo=hackerrank&logoColor=F7DF1E)](https://www.hackerrank.com/certificates/e1fa73daed56)
 
-[![Live Site](https://img.shields.io/badge/Live%20Site-ravionus.com-6366F1?style=for-the-badge&logo=globe&logoColor=white)](https://ravionus.com)
-[![Source Code](https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ravionus/ravionus.com)
+## `06` &nbsp; EDUCATION
 
-</div>
-
-> A fully static developer tools and interactive learning platform — **built and maintained solo**
-
-| Feature | Details |
-|---------|---------|
-| 🧰 **22 Utility Tools** | Base64 encoder/decoder, JSON formatter, JWT decoder, QR code generator, Regex tester, and more |
-| 🎮 **11 Code Playgrounds** | Interactive in-browser sandboxes for hands-on learning |
-| 📚 **Ravionus Learn** | Quizzes with progress tracking, Canvas-based certificate generation |
-| 🔐 **Firebase Integration** | Authentication + Firestore — optional cloud sync, all features work without login |
-| ✅ **1,370+ E2E Tests** | Comprehensive Playwright test coverage across every tool and playground |
-| ⚙️ **Smart CI/CD Pipeline** | GitHub Actions with path-filtered scheduled smoke and regression runs |
-
-**Tech Stack:** `HTML` `CSS` `Vanilla JavaScript` `Python` `Playwright` `GitHub Actions` `Firebase`
-
----
-
-## 📊 Professional Highlights
-
-### Experience
-
-| Company | Timeline | Domain |
-|---------|----------|--------|
-| **Talentica Software** | Jun 2026 – Present | Product Engineering / SaaS |
-| **Cognizant** | Aug 2021 – Jun 2026 | US Healthcare (CA), Enterprise SaaS, LMS |
-
-### Key Achievements
-
-✅ **Zero** critical post-production defects across 4 major projects  
-📈 **25%** improvement in test execution efficiency  
-🐛 **200+** defects reported and resolved, including **15+ critical issues**  
-👥 Mentored **5+ junior testers**, fostering team growth  
-🏆 **Coral Award** recipient — *Apr 2025* and *Jul 2023*  
-
----
-
-## 🏅 Certifications & Credentials
-
-<div>
-
-[![Azure Fundamentals](https://img.shields.io/badge/AZ--900-Azure%20Fundamentals-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)](https://learn.microsoft.com/en-us/users/raviprasadchowdhary/credentials/b78a7b064301b75e)
-[![GitHub Fundamentals](https://img.shields.io/badge/GH--900-GitHub%20Fundamentals-181717?style=flat-square&logo=github&logoColor=white)](https://learn.microsoft.com/en-in/users/raviprasadchowdhary/credentials/b4a2e6363344b6c1)
-[![CCA--F](https://img.shields.io/badge/CCA--F-Claude%20Certified%20Architect%20--%20Foundations-D97757?style=flat-square&logo=anthropic&logoColor=white)](https://verify.skilljar.com/c/y3p2j5j9va38)
-[![Scrum Fundamentals](https://img.shields.io/badge/Scrum%20Fundamentals%20Certified-009FDA?style=flat-square&logo=scrumalliance&logoColor=white)](https://www.scrumstudy.com/certification/verify?type=SFC&number=1003673)
-[![HackerRank SQL](https://img.shields.io/badge/SQL%20Basic-HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/certificates/145cd82bc49b)
-[![JavaScript Basic](https://img.shields.io/badge/JavaScript%20Basic-HackerRank-F7DF1E?style=flat-square&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/certificates/e1fa73daed56)
-
-</div>
-
----
-
-## 🎓 Education
-
-**B.E. - Electrical & Electronics Engineering**
-
-Sri Jayachamarajendra College of Engineering, JSS Science & Technology University, Mysuru
-
-📊 **CGPA:** 8.52 / 10 | **Period:** 2017 – 2021
+**B.E. Electrical & Electronics Engineering** · Sri Jayachamarajendra College of Engineering, JSS Science & Technology University, Mysuru<br>
+CGPA **8.52 / 10** · 2017–2021
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6366F1&height=100&section=footer" width="100%"/>
+`OPEN TO QA ENGINEER / SDET / AUTOMATION ROLES`
+
+[LINKEDIN](https://www.linkedin.com/in/raviprasad07) &nbsp; / &nbsp;
+[RAVIONUS](https://ravionus.com) &nbsp; / &nbsp;
+[EMAIL](mailto:Raviprasad.QE@gmail.com)
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=160&section=footer&color=0:84CC16,50:1D4ED8,100:111827&text=QUALITY%20%2F%20TEST%20%2F%20SHIP&fontSize=22&fontColor=FFFFFF&fontAlignY=65&animation=twinkling" alt="Animated quality, test, ship footer" width="100%">

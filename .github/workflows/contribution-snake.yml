@@ -1,0 +1,41 @@
+name: Refresh contribution snake
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - README.md
+      - scripts/generate_contribution_snake.py
+      - .github/workflows/contribution-snake.yml
+  schedule:
+    - cron: "23 0 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8 # v6.0.1
+
+      - name: Generate the light and dark SVGs
+        run: python3 scripts/generate_contribution_snake.py
+
+      - name: Commit updated SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contribution-snake-light.svg assets/contribution-snake-dark.svg
+          if git diff --cached --quiet; then
+            echo "Contribution graph has not changed."
+            exit 0
+          fi
+          git commit -m "Update contribution snake"
+          git push
