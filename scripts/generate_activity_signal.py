@@ -15,7 +15,7 @@ CELL_SIZE = 10
 GAP = 3
 STEP = CELL_SIZE + GAP
 LEFT = 18
-TOP = 26
+TOP = 40
 
 PALETTES = {
     "light": {
@@ -85,7 +85,7 @@ def render_svg(
             column = (day - week_start).days // 7
             x = LEFT + column * STEP
             parts.append(
-                f'<text x="{x}" y="{TOP - 7}" fill="{palette["text"]}" font-family="sans-serif" font-size="9">{escape(day.strftime("%b"))}</text>'
+                f'<text x="{x}" y="{TOP - 6}" fill="{palette["text"]}" font-family="sans-serif" font-size="9">{escape(day.strftime("%b"))}</text>'
             )
 
     for offset, day in enumerate(days):
