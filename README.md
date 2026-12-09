@@ -24,11 +24,11 @@
 
 <div align="center">
 
-### LIVE QUALITY SIGNAL
+### CONTRIBUTION PULSE
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-signal-dark.svg">
-  <img alt="Animated quality signal sweeping across Raviprasad's GitHub contribution activity" src="./assets/activity-signal-light.svg" width="100%">
+  <img alt="Animated pulse rings highlighting active days on Raviprasad's GitHub contribution graph" src="./assets/activity-signal-light.svg" width="100%">
 </picture>
 
 </div>

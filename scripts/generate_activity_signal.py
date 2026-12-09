@@ -64,19 +64,12 @@ def render_svg(
     height = TOP + 7 * STEP - GAP + 28
     palette = PALETTES[theme]
     cells = palette["cells"]
-    graph_height = 7 * STEP - GAP
-    scanner_start = LEFT - 24
-    scanner_end = width - LEFT
 
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" role="img">',
-        "<title>Animated GitHub contribution activity signal</title>",
+        "<title>Animated pulses highlighting active GitHub contribution days</title>",
         f'<text x="{LEFT}" y="14" fill="{palette["text"]}" font-family="sans-serif" font-size="10">CONTRIBUTIONS / LAST YEAR</text>',
         f'<text x="{width - LEFT}" y="14" fill="{palette["text"]}" font-family="sans-serif" font-size="10" text-anchor="end">{total:,} contributions</text>',
-        "<defs>",
-        f'<linearGradient id="signal-gradient" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="{palette["signal"]}" stop-opacity="0"/><stop offset="0.5" stop-color="{palette["signal"]}" stop-opacity="0.8"/><stop offset="1" stop-color="{palette["signal"]}" stop-opacity="0"/></linearGradient>',
-        '<filter id="signal-glow" x="-100%" y="-20%" width="300%" height="140%"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>',
-        "</defs>",
     ]
 
     days = [week_start + timedelta(days=offset) for offset in range(day_count)]
@@ -100,18 +93,31 @@ def render_svg(
             f"<title>{day.isoformat()}: {count} contributions</title></rect>"
         )
 
-    parts.extend(
-        [
-            f'<rect x="{scanner_start}" y="{TOP}" width="28" height="{graph_height}" fill="url(#signal-gradient)" filter="url(#signal-glow)" opacity="0.7">',
-            f'<animate attributeName="x" values="{scanner_start};{scanner_end}" dur="8s" repeatCount="indefinite"/>',
-            "</rect>",
-            f'<line x1="{scanner_start + 14}" y1="{TOP - 3}" x2="{scanner_start + 14}" y2="{TOP + graph_height}" stroke="{palette["signal"]}" stroke-width="1.5" opacity="0.9">',
-            f'<animate attributeName="x1" values="{scanner_start + 14};{scanner_end + 14}" dur="8s" repeatCount="indefinite"/>',
-            f'<animate attributeName="x2" values="{scanner_start + 14};{scanner_end + 14}" dur="8s" repeatCount="indefinite"/>',
-            "</line>",
-            "</svg>",
-        ]
-    )
+    active_days = sorted(
+        (
+            (count, day)
+            for day, (_, count) in contributions.items()
+            if count > 0
+        ),
+        reverse=True,
+    )[:3]
+    for index, (_, day) in enumerate(active_days):
+        offset = (day - week_start).days
+        column, row = divmod(offset, 7)
+        cx = LEFT + column * STEP + CELL_SIZE / 2
+        cy = TOP + row * STEP + CELL_SIZE / 2
+        delay = index * 0.65
+        parts.extend(
+            [
+                f'<circle cx="{cx}" cy="{cy}" r="3" fill="none" stroke="{palette["signal"]}" stroke-width="1.5">',
+                f'<animate attributeName="r" values="3;12" dur="2.6s" begin="{delay}s" repeatCount="indefinite"/>',
+                f'<animate attributeName="opacity" values="0.95;0" dur="2.6s" begin="{delay}s" repeatCount="indefinite"/>',
+                "</circle>",
+                f'<circle cx="{cx}" cy="{cy}" r="2" fill="{palette["signal"]}" opacity="0.95"/>',
+            ]
+        )
+
+    parts.append("</svg>")
     return "\n".join(parts) + "\n"
 
 
